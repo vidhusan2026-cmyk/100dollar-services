@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Search results are generated pages and should not be indexed.
+Disallow: /search
+
+Sitemap: https://100dollarservices.com/sitemap.xml

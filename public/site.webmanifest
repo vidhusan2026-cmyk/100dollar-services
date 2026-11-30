@@ -1,0 +1,17 @@
+{
+  "name": "100 Dollar Services",
+  "short_name": "100 Dollar",
+  "description": "An emerging online-first digital services company.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ec",
+  "theme_color": "#0c1b2a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
